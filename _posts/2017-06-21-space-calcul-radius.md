@@ -1,18 +1,13 @@
 ---
 layout: post
-title: How calculate a coverage area for a satellite ?
-subtitle: Explanation and computation details to find the coverage area of a satellite
+title: How can we calculate a satellite’s coverage area?
+subtitle: A geometry problem from a satellite filing.
 image: /img/coverage-example.png
 tags:
   - physics
   - space
 published: true
 ---
-In this post we will try to find, in a trigonometric and equations way, how can we find the coverage area of a satellite.
+This archived note introduces the geometry of satellite coverage using a diagram from a SpaceX filing with the FCC.
 
-SpaceX in a FCC applicaiton provide this picture : ![spacex picture](https://anisayari.github.com/img/blog/spacex-fcc.png)
-
-
-**Here is some bold text**
-
-## Here is a secondary heading
+![Satellite coverage geometry from the filing](/img/blog/spacex-fcc.png)
